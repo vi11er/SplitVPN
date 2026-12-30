@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+dist/
+out/
+publish/
+_old_running_*/
+*.zip
+
+# IDE & OS
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.cache
+Thumbs.db
+Desktop.ini
+
+# Runtime, secrets & local configs
+*.ovpn
+*.log
+creds.dat
+settings.json
+active-routes.json
+cache/
+runtime/

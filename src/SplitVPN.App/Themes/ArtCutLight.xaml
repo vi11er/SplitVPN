@@ -1,0 +1,30 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- ART Cut Light — Soft Warm Milky Palette (easy on the eyes, zero harsh white) -->
+    <Color x:Key="ArtShadowColor">#22000000</Color>
+    <Color x:Key="ArtAccentColor">#947BE8</Color>
+
+    <SolidColorBrush x:Key="ArtBg" Color="#F3EFE6" />
+    <SolidColorBrush x:Key="ArtPanel" Color="#FAF7F0" />
+    <SolidColorBrush x:Key="ArtChip" Color="#EAE4D8" />
+    <SolidColorBrush x:Key="ArtChipHover" Color="#E0D9CA" />
+    <SolidColorBrush x:Key="ArtFg" Color="#222226" />
+    <SolidColorBrush x:Key="ArtDim" Color="#6B6B73" />
+    <SolidColorBrush x:Key="ArtLine" Color="#DDD6C7" />
+    <SolidColorBrush x:Key="ArtAccent" Color="#947BE8" />
+    <SolidColorBrush x:Key="ArtAccentHover" Color="#8468DE" />
+    <SolidColorBrush x:Key="ArtInk" Color="#FAF7F0" />
+    <SolidColorBrush x:Key="ArtBed" Color="#ECE6D9" />
+    <SolidColorBrush x:Key="ArtTime" Color="#7456D6" />
+    <SolidColorBrush x:Key="ArtWave" Color="#A38DEB" />
+    <SolidColorBrush x:Key="ArtPlay" Color="#947BE8" />
+    <SolidColorBrush x:Key="ArtEdge" Color="#C9C1B0" />
+    <SolidColorBrush x:Key="ArtDanger" Color="#C93B47" />
+    <SolidColorBrush x:Key="ArtDangerHover" Color="#B62D39" />
+    <SolidColorBrush x:Key="ArtSuccess" Color="#2C8C5A" />
+    <SolidColorBrush x:Key="ArtWarning" Color="#B67B20" />
+    <SolidColorBrush x:Key="ArtOverlay" Color="#8F000000" />
+    <SolidColorBrush x:Key="ArtRowAlt" Color="#F4F0E7" />
+    <SolidColorBrush x:Key="ArtTooltipBg" Color="#26242D" />
+    <SolidColorBrush x:Key="ArtTooltipFg" Color="#FAF7F0" />
+</ResourceDictionary>
